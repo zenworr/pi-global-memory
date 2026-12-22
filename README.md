@@ -1,5 +1,8 @@
 # pi-global-memory
 
+> [!NOTE]
+> **Archived.** Use [Bitter Pi](https://github.com/zenworr/bitter-pi)’s [Archive](https://github.com/zenworr/bitter-pi/blob/main/docs/archive.md) extension to search saved Pi, Claude Code, Codex and OpenCode sessions. `archive()` replaces `global_history_file()`.
+
 Local conversation history across Pi, Codex, Claude Code and OpenCode. No model calls, embeddings, uploads or daemon.
 
 ```sh
